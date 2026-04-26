@@ -1,0 +1,34 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<h2>Dashboard</h2>
+
+<a href="/logout">Logout</a>
+
+<h3>Add Study Session</h3>
+<form method="POST" action="/add">
+    <input name="subject" placeholder="Subject" required>
+    <input name="duration" placeholder="Duration (minutes)" required>
+    <input name="date" type="date" required>
+    <button type="submit">Add</button>
+</form>
+<h3>Total Study Time: {{ total_hours }} minutes</h3>
+
+<h3>Subject Breakdown</h3>
+<ul>
+{% for s in subject_data %}
+    <li>{{ s[0] }} - {{ s[1] }} min</li>
+{% endfor %}
+</ul>
+
+<h3>Recent Study Activity</h3>
+
+<ul>
+{% for s in sessions %}
+    <li>
+        {{ s[2] }} - {{ s[3] }} min - {{ s[4] }}
+
+        <a href="/delete/{{ s[0] }}">Delete</a>
+        <a href="/edit/{{ s[0] }}">Edit</a>
+    </li>
+{% endfor %}
+</ul>
+<script src="{{ url_for('static', filename='script.js') }}"></script>

@@ -1,0 +1,87 @@
+body {
+    font-family: Arial;
+    background-color: #f4f4f4;
+    margin: 20px;
+}
+
+h2, h3 {
+    color: #333;
+}
+
+form {
+    background: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+ul {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    list-style: none;
+}
+
+li {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+a {
+    margin-left: 10px;
+    text-decoration: none;
+    color: blue;
+}
+.auth-container {
+    width: 320px;
+    margin: 80px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.auth-container input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.auth-container button {
+    width: 95%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.auth-container button:hover {
+    background-color: #45a049;
+}
+
+.auth-container a {
+    display: block;
+    margin-top: 10px;
+    color: blue;
+    text-decoration: none;
+}
